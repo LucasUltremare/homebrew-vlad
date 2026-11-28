@@ -1,6 +1,6 @@
 cask "vlad" do
-  version "0.1.0"
-  sha256 "6bff32963f9e4e17bcad78910a46f2a0aaf16d9679852351493b0b24497ff0bc"
+  version "0.1.1"
+  sha256 "55a774db5554a0ba38628061c17c75a1d9b482ca9f3b2bb68aab62b06e7d9068"
 
   url "https://github.com/LucasUltremare/homebrew-vlad/releases/download/v#{version}/Vlad-#{version}-arm64-mac.zip"
   name "Vlad"
